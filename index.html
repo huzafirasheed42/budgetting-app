@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Budget App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="top-section">
+
+        <div class="card">
+            <h3>Budget</h3>
+            <input type="number" id="budgetInput" placeholder="Enter Total Amount">
+            <button onclick="setBudget()">Set Budget</button>
+        </div>
+
+        <div class="card">
+            <h3>Expenses</h3>
+            <input type="text" id="expenseTitle" placeholder="Expense Title">
+            <input type="number" id="expenseAmount" placeholder="Amount">
+            <button onclick="addExpense()">Check Amount</button>
+        </div>
+
+    </div>
+
+    <div class="summary">
+        <div>
+            <h4>Total Budget</h4>
+            <p id="totalBudget">0</p>
+        </div>
+        <div>
+            <h4>Expenses</h4>
+            <p id="totalExpenses">0</p>
+        </div>
+        <div>
+            <h4>Balance</h4>
+            <p id="balance">0</p>
+        </div>
+    </div>
+
+    <div class="expense-list">
+        <h3>Expense List</h3>
+        <div id="expenseContainer"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

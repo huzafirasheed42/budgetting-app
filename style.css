@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 40px;
+    background: #f2f4f9;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.top-section {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.card {
+    flex: 1;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+input {
+    width: 94%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+button {
+    background: #5c7cfa;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #4c6ef5;
+}
+
+.summary {
+    background: linear-gradient(to right, #5c7cfa, #748ffc);
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.summary div {
+    text-align: center;
+}
+
+.summary h4 {
+    margin: 0;
+    font-weight: normal;
+}
+
+.summary p {
+    margin: 5px 0 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.expense-list {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.expense-list h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.expense-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.expense-bar {
+    width: 5px;
+    height: 25px;
+    background: #5c7cfa;
+    border-radius: 4px;
+}
+
+.actions i {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.actions .fa-trash {
+    color: #5c7cfa;
+}
+
+.actions .fa-edit {
+    color: #5c7cfa;
+}
+
+.no-expense {
+    text-align: center;
+    padding: 40px 0;
+    color: #888;
+    font-size: 16px;
+}
